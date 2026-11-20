@@ -7,6 +7,8 @@ import time
 import os
 from psycopg2 import errors
 
+import utils.transport
+import utils.session
 DB_NAME = "postgres"
 DB_USER = "postgres"
 DB_PASSWORD = "postgres"
